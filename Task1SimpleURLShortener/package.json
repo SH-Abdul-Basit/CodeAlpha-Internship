@@ -1,0 +1,21 @@
+{
+  "name": "task1simpleurlshortener",
+  "version": "1.0.0",
+  "description": "Shortens URLs ",
+  "license": "MIT",
+  "author": "Sheikh Abdul Basit",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "nodemon server.js"
+  },
+  "dependencies": {
+    "better-sqlite3": "^12.10.0",
+    "ejs": "^5.0.2",
+    "express": "^5.2.1",
+    "nodemon": "^3.1.14",
+    "shorturly": "^1.0.0",
+    "tinyurl-api": "^1.0.1"
+  }
+}
